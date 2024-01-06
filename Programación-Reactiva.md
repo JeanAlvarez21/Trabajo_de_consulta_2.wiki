@@ -74,6 +74,8 @@ Es un conjunto de herramientas, bibliotecas y convenciones que proporciona una e
 
 # Operadores
 
+Los operadores permiten realizar diversas operaciones como mapeo de datos, filtrado, combinación de flujos, entre otros, de manera declarativa y funcional, lo que facilita el manejo de flujos de datos asíncronos de manera más sencilla y legible.
+
 Algunos de los operadores más comunes en la programación reactiva son:
 
 * **map:** Transforma cada elemento del flujo de entrada mediante una función dada.
@@ -95,5 +97,3 @@ Algunos de los operadores más comunes en la programación reactiva son:
 * **Distinct Until:** Emite cada valor único del flujo de entrada hasta que ocurra un cambio.
 
 * **Sample:** Muestra un porcentaje aleatorio de los elementos del flujo de entrada.
-
-Estos operadores permiten realizar diversas operaciones como mapeo de datos, filtrado, combinación de flujos, entre otros, de manera declarativa y funcional, lo que facilita el manejo de flujos de datos asíncronos de manera más sencilla y legible.
