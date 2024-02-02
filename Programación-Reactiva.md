@@ -1,6 +1,8 @@
 # Qué es la Programación Reactiva?
 Es un paradigma de la programación centrado en el trabajo con flujos de datos finitos o infinitos de manera asíncrona, es decir, que trabaja con flujos de datos que pueden varias a lo largo del tiempo debido a eventos, interacciones del usuario u otras fuentes.
 
+Debido a esto, la programación reactiva se caracteriza por ser no bloqueante, lo que significa que las operaciones no esperan activamente a que se completen antes de pasar a la siguiente tarea. En cambio, aprovecha la asincronía para permitir que la aplicación continúe ejecutándose y respondiendo a eventos mientras se procesan otras operaciones en segundo plano.
+
 La Programación Reactiva utiliza conceptos como observables y observadores, donde los observables representan secuencias de eventos o valores que pueden ocurrir en el tiempo, y los observadores reaccionan a estos eventos. 
 
 ***
