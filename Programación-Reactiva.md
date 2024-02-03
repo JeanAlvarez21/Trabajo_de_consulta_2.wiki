@@ -7,6 +7,12 @@ La Programación Reactiva utiliza conceptos como observables y observadores, don
 
 ***
 
+# Patrón Observer
+Es un patrón de diseño que se utiliza en la Programación Reactiva, este patrón se basa en dos tipos de objetos: el sujeto observable y los observadores.
+El sujeto observable mantiene una lista de suscriptores mientras que los observadores, por otro lado, son los que se suscriben y desuscriben al sujeto que tenga información de su interés.
+                                                 
+Este patrón es fundamental en la programación reactiva, ya que el flujo de datos está en constante cambio, y los observadores necesitan reaccionar a estos cambios.
+***
 # Manifiesto Reactivo
 El Manifiesto Reactivo es un documento que establece los principios fundamentales de los Sistemas Reactivos y describe las características que definen a estos sistemas. Según el manifiesto, los Sistemas Reactivos son:
 
@@ -19,13 +25,6 @@ Se refiere a la capacidad de un sistema para recuperarse de fallos y errores de 
 ## Elásticos: 
 Se refiere a la capacidad de escalar y adaptarse a la carga de trabajo, facilitando la capacidad de aprovechar recursos adicionales cuando la carga aumenta y liberar recursos cuando la carga disminuye.
 
-***
-
-# Patrón Observer
-Es un patrón de diseño que se utiliza en la Programación Reactiva, este patrón se basa en dos tipos de objetos: el sujeto observable y los observadores.
-El sujeto observable mantiene una lista de suscriptores mientras que los observadores, por otro lado, son los que se suscriben y desuscriben al sujeto que tenga información de su interés.
-                                                 
-Este patrón es fundamental en la programación reactiva, ya que el flujo de datos está en constante cambio, y los observadores necesitan reaccionar a estos cambios.
 ***
 
 # Ventajas / Desventajas
